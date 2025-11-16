@@ -1,0 +1,55 @@
+.cuerpo {
+  background-color: grey;
+  color: white;
+  width: 40vw;
+  margin-top: 10%;
+  padding-bottom: 2%;
+  box-shadow: 4px 4px 8px rgba(0, 0, 0, 0.3);
+  border-radius: 20px;
+  border: 5px solid black;
+}
+.cuerpo--secundario {
+  padding-top: 2%;
+}
+
+.cuerpo-texto {
+  background-color: #ddd;
+  border: 2px solid #aaa;
+  box-shadow: inset 1px 1px 3px #999;
+}
+.texto {
+  font-size: 1.2vw; /* para que ocupe un 2% de la ventana */
+}
+
+.opciones {
+  font-size: 1vw;
+}
+
+fieldset {
+  background-color: grey;
+  border-radius: 20px;
+}
+
+.finJuegoPerder {
+  font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+  color: rgb(206, 13, 13);
+  background-color: rgb(0, 0, 0);
+}
+
+.finJuegoGanar {
+  font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+  color: rgb(21, 255, 0);
+  background-color: rgb(0, 0, 0);
+}
+
+body {
+  background-color: rgb(163, 162, 162);
+}
+
+.titulo {
+  font-size: 4vw;
+}
+
+h2 {
+  font-size: 1.5vw;
+}
